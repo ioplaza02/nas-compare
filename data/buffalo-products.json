@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T14:24:21.148Z",
+ "updatedAt": "2026-12-16T08:52:39.628Z",
  "source": "バッファロー公式サイト（buffalo.jp）商品ページの仕様表",
  "newProducts": [
   {
@@ -194,7 +194,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:17:53.099Z",
+   "lastCheckedAt": "2026-12-16T08:46:11.553Z",
    "fallbackFields": []
   },
   {
@@ -377,7 +377,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:18:07.598Z",
+   "lastCheckedAt": "2026-12-16T08:46:24.909Z",
    "fallbackFields": []
   },
   {
@@ -560,7 +560,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:18:21.339Z",
+   "lastCheckedAt": "2026-12-16T08:46:39.044Z",
    "fallbackFields": []
   },
   {
@@ -720,7 +720,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:18:31.620Z",
+   "lastCheckedAt": "2026-12-16T08:46:48.913Z",
    "fallbackFields": []
   },
   {
@@ -859,7 +859,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびSSD) ※SSDが保証総書込み容量(TBW)に達した場合は、書き込み保証対象外となります"
    },
-   "lastCheckedAt": "2026-12-15T14:18:37.589Z",
+   "lastCheckedAt": "2026-12-16T08:46:54.920Z",
    "fallbackFields": []
   },
   {
@@ -1075,7 +1075,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:18:57.716Z",
+   "lastCheckedAt": "2026-12-16T08:47:14.924Z",
    "fallbackFields": []
   },
   {
@@ -1290,7 +1290,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:19:17.125Z",
+   "lastCheckedAt": "2026-12-16T08:47:35.519Z",
    "fallbackFields": []
   },
   {
@@ -1476,7 +1476,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:19:31.134Z",
+   "lastCheckedAt": "2026-12-16T08:47:49.055Z",
    "fallbackFields": []
   },
   {
@@ -1662,7 +1662,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:19:45.084Z",
+   "lastCheckedAt": "2026-12-16T08:48:02.997Z",
    "fallbackFields": []
   },
   {
@@ -1739,7 +1739,7 @@
      "supported": true
     },
     "SSDキャッシュ": {
-     "value": "〇（ファイル共有/iSCSI） Ver.1.68以降 別途オプション品 OP-NVSSD（PCIeカード+SSD）が必要となります。",
+     "value": "○（ファイル共有/iSCSI） Ver.1.68以降 別途オプション品 OP-NVSSD（PCIeカード+SSD）が必要となります。",
      "supported": true
     },
     "レプリケーション": {
@@ -1939,7 +1939,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:20:15.097Z",
+   "lastCheckedAt": "2026-12-16T08:48:33.031Z",
    "fallbackFields": []
   },
   {
@@ -1972,7 +1972,7 @@
    "warrantyText": "3年間（本体およびハードディスク）",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇 対応しているクラウドストレージサービスは、こちらをご覧ください。",
+     "value": "○ 対応しているクラウドストレージサービスは、こちらをご覧ください。",
      "supported": true
     },
     "Time Machine": {
@@ -1980,15 +1980,15 @@
      "supported": true
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇 Ver.1.20以降",
+     "value": "○ Ver.1.20以降",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -1996,11 +1996,11 @@
      "supported": true
     },
     "スナップショット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "不変スナップショット": {
-     "value": "〇 Ver.2.00以降",
+     "value": "○ Ver.2.00以降",
      "supported": true
     },
     "ドライブ暗号化": {
@@ -2016,7 +2016,7 @@
      "supported": true
     },
     "SSDキャッシュ": {
-     "value": "〇（ファイル共有） ○（iSCSI）※ファームウェアVer.1.10以降で対応 別途オプション品 OP-NVSSD（PCIeカード+SSD）が必要となります。",
+     "value": "○（ファイル共有） ○（iSCSI）※ファームウェアVer.1.10以降で対応 別途オプション品 OP-NVSSD（PCIeカード+SSD）が必要となります。",
      "supported": true
     },
     "レプリケーション": {
@@ -2036,11 +2036,11 @@
      "supported": null
     },
     "異常ファイル操作検知": {
-     "value": "〇 Ver.1.42以降",
+     "value": "○ Ver.1.42以降",
      "supported": true
     },
     "メタデータ二重化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     }
    },
@@ -2200,7 +2200,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間（本体およびハードディスク）"
    },
-   "lastCheckedAt": "2026-12-15T14:20:41.921Z",
+   "lastCheckedAt": "2026-12-16T08:48:59.048Z",
    "fallbackFields": []
   },
   {
@@ -2230,7 +2230,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇 対応しているクラウドストレージサービスは、こちらをご覧ください。",
+     "value": "○ 対応しているクラウドストレージサービスは、こちらをご覧ください。",
      "supported": true
     },
     "Time Machine": {
@@ -2238,15 +2238,15 @@
      "supported": true
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -2254,11 +2254,11 @@
      "supported": true
     },
     "スナップショット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "不変スナップショット": {
-     "value": "〇 Ver.6.30以降",
+     "value": "○ Ver.6.30以降",
      "supported": true
     },
     "ドライブ暗号化": {
@@ -2294,11 +2294,11 @@
      "supported": null
     },
     "異常ファイル操作検知": {
-     "value": "〇 Ver.6.20以降",
+     "value": "○ Ver.6.20以降",
      "supported": true
     },
     "メタデータ二重化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     }
    },
@@ -2350,7 +2350,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:20:49.783Z",
+   "lastCheckedAt": "2026-12-16T08:49:07.044Z",
    "fallbackFields": []
   },
   {
@@ -2383,7 +2383,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇 対応しているクラウドストレージサービスは、こちらをご覧ください。",
+     "value": "○ 対応しているクラウドストレージサービスは、こちらをご覧ください。",
      "supported": true
     },
     "Time Machine": {
@@ -2391,15 +2391,15 @@
      "supported": true
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -2407,11 +2407,11 @@
      "supported": true
     },
     "スナップショット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "不変スナップショット": {
-     "value": "〇 Ver.6.30以降",
+     "value": "○ Ver.6.30以降",
      "supported": true
     },
     "ドライブ暗号化": {
@@ -2447,11 +2447,11 @@
      "supported": null
     },
     "異常ファイル操作検知": {
-     "value": "〇 Ver.6.20以降",
+     "value": "○ Ver.6.20以降",
      "supported": true
     },
     "メタデータ二重化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     }
    },
@@ -2522,7 +2522,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:21:01.214Z",
+   "lastCheckedAt": "2026-12-16T08:49:19.017Z",
    "fallbackFields": []
   },
   {
@@ -2555,7 +2555,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇 対応しているクラウドストレージサービスは、こちらをご覧ください。",
+     "value": "○ 対応しているクラウドストレージサービスは、こちらをご覧ください。",
      "supported": true
     },
     "Time Machine": {
@@ -2563,15 +2563,15 @@
      "supported": true
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -2579,11 +2579,11 @@
      "supported": true
     },
     "スナップショット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "不変スナップショット": {
-     "value": "〇 Ver.6.30以降",
+     "value": "○ Ver.6.30以降",
      "supported": true
     },
     "ドライブ暗号化": {
@@ -2619,11 +2619,11 @@
      "supported": null
     },
     "異常ファイル操作検知": {
-     "value": "〇 Ver.6.20以降",
+     "value": "○ Ver.6.20以降",
      "supported": true
     },
     "メタデータ二重化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     }
    },
@@ -2714,7 +2714,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:21:17.742Z",
+   "lastCheckedAt": "2026-12-16T08:49:34.974Z",
    "fallbackFields": []
   },
   {
@@ -2747,7 +2747,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇 対応しているクラウドストレージサービスは、こちらをご覧ください。",
+     "value": "○ 対応しているクラウドストレージサービスは、こちらをご覧ください。",
      "supported": true
     },
     "Time Machine": {
@@ -2755,15 +2755,15 @@
      "supported": true
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -2771,11 +2771,11 @@
      "supported": true
     },
     "スナップショット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "不変スナップショット": {
-     "value": "〇 Ver.6.30以降",
+     "value": "○ Ver.6.30以降",
      "supported": true
     },
     "ドライブ暗号化": {
@@ -2811,11 +2811,11 @@
      "supported": null
     },
     "異常ファイル操作検知": {
-     "value": "〇 Ver.6.20以降",
+     "value": "○ Ver.6.20以降",
      "supported": true
     },
     "メタデータ二重化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     }
    },
@@ -2887,7 +2887,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:21:29.063Z",
+   "lastCheckedAt": "2026-12-16T08:49:46.978Z",
    "fallbackFields": []
   },
   {
@@ -2917,7 +2917,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -2925,23 +2925,23 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
@@ -2961,7 +2961,7 @@
      "supported": false
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -3039,7 +3039,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:21:39.108Z",
+   "lastCheckedAt": "2026-12-16T08:49:57.533Z",
    "fallbackFields": []
   },
   {
@@ -3069,7 +3069,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -3077,23 +3077,23 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
@@ -3109,11 +3109,11 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -3191,7 +3191,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:21:49.308Z",
+   "lastCheckedAt": "2026-12-16T08:50:07.059Z",
    "fallbackFields": []
   },
   {
@@ -3222,7 +3222,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -3230,27 +3230,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇 ※システム領域で使用しているドライブが故障した場合を除く。",
+     "value": "○ ※システム領域で使用しているドライブが故障した場合を除く。",
      "supported": true
     },
     "ホットスペア": {
@@ -3266,7 +3266,7 @@
      "supported": false
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -3344,7 +3344,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:21:59.073Z",
+   "lastCheckedAt": "2026-12-16T08:50:17.591Z",
    "fallbackFields": []
   },
   {
@@ -3375,7 +3375,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -3383,27 +3383,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇 ※システム領域で使用しているドライブが故障した場合を除く。",
+     "value": "○ ※システム領域で使用しているドライブが故障した場合を除く。",
      "supported": true
     },
     "ホットスペア": {
@@ -3415,11 +3415,11 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -3497,7 +3497,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:22:09.049Z",
+   "lastCheckedAt": "2026-12-16T08:50:27.570Z",
    "fallbackFields": []
   },
   {
@@ -3528,7 +3528,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -3536,27 +3536,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇 ※システム領域で使用しているドライブが故障した場合を除く。",
+     "value": "○ ※システム領域で使用しているドライブが故障した場合を除く。",
      "supported": true
     },
     "ホットスペア": {
@@ -3572,7 +3572,7 @@
      "supported": false
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -3650,7 +3650,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:22:20.069Z",
+   "lastCheckedAt": "2026-12-16T08:50:37.047Z",
    "fallbackFields": []
   },
   {
@@ -3681,7 +3681,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇 ※対応確認済みクラウドストレージサービスはこちらをご確認ください。",
+     "value": "○ ※対応確認済みクラウドストレージサービスはこちらをご確認ください。",
      "supported": true
     },
     "Time Machine": {
@@ -3689,27 +3689,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇 ※システム領域で使用しているドライブが故障した場合を除く。",
+     "value": "○ ※システム領域で使用しているドライブが故障した場合を除く。",
      "supported": true
     },
     "ホットスペア": {
@@ -3721,11 +3721,11 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -3793,7 +3793,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:22:27.077Z",
+   "lastCheckedAt": "2026-12-16T08:50:45.053Z",
    "fallbackFields": []
   },
   {
@@ -3825,7 +3825,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -3833,27 +3833,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -3947,7 +3947,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:22:37.697Z",
+   "lastCheckedAt": "2026-12-16T08:50:55.034Z",
    "fallbackFields": []
   },
   {
@@ -3979,7 +3979,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -3987,27 +3987,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -4101,7 +4101,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:22:47.116Z",
+   "lastCheckedAt": "2026-12-16T08:51:05.056Z",
    "fallbackFields": []
   },
   {
@@ -4133,7 +4133,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -4141,27 +4141,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -4255,7 +4255,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:22:57.100Z",
+   "lastCheckedAt": "2026-12-16T08:51:15.651Z",
    "fallbackFields": []
   },
   {
@@ -4287,7 +4287,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -4295,27 +4295,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -4327,7 +4327,7 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
@@ -4409,7 +4409,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:23:07.641Z",
+   "lastCheckedAt": "2026-12-16T08:51:25.070Z",
    "fallbackFields": []
   },
   {
@@ -4441,7 +4441,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -4449,27 +4449,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -4481,7 +4481,7 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
@@ -4563,7 +4563,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:23:17.198Z",
+   "lastCheckedAt": "2026-12-16T08:51:35.100Z",
    "fallbackFields": []
   },
   {
@@ -4594,7 +4594,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -4602,31 +4602,31 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
-     "value": "〇 ※記憶域スペース利用時のみ対応",
+     "value": "○ ※記憶域スペース利用時のみ対応",
      "supported": true
     },
     "SSDキャッシュ": {
@@ -4638,7 +4638,7 @@
      "supported": false
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -4729,7 +4729,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:23:29.187Z",
+   "lastCheckedAt": "2026-12-16T08:51:47.039Z",
    "fallbackFields": [
     "releaseDate"
    ]
@@ -4762,7 +4762,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -4770,31 +4770,31 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
-     "value": "〇 ※記憶域スペース利用時のみ対応",
+     "value": "○ ※記憶域スペース利用時のみ対応",
      "supported": true
     },
     "SSDキャッシュ": {
@@ -4802,11 +4802,11 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -4826,7 +4826,7 @@
      "supported": false
     }
    },
-   "releaseDate": "2026年10月中旬（プレスリリース）",
+   "releaseDate": "2026年12月",
    "status": "現行",
    "statusNote": null,
    "variants": [
@@ -4897,10 +4897,8 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:23:41.973Z",
-   "fallbackFields": [
-    "releaseDate"
-   ]
+   "lastCheckedAt": "2026-12-16T08:51:59.020Z",
+   "fallbackFields": []
   },
   {
    "id": "ws6210dnw5",
@@ -4929,7 +4927,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -4937,27 +4935,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -4973,7 +4971,7 @@
      "supported": false
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -5051,7 +5049,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:23:51.114Z",
+   "lastCheckedAt": "2026-12-16T08:52:09.133Z",
    "fallbackFields": []
   },
   {
@@ -5081,7 +5079,7 @@
    "warrantyText": "3年間(本体およびハードディスク)",
    "features": {
     "クラウドストレージ連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Time Machine": {
@@ -5089,27 +5087,27 @@
      "supported": false
     },
     "リモート監視（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "クラウドバックアップ（キキNavi）": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ドライブ暗号化": {
-     "value": "〇 ※BitLocker使用(ベーシックディスクのみ対応)",
+     "value": "○ ※BitLocker使用(ベーシックディスクのみ対応)",
      "supported": true
     },
     "ホットスワップ": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "ホットスペア": {
@@ -5121,11 +5119,11 @@
      "supported": false
     },
     "データ重複除去": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "レプリケーション": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "フェイルオーバー": {
@@ -5203,7 +5201,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-15T14:24:01.839Z",
+   "lastCheckedAt": "2026-12-16T08:52:19.089Z",
    "fallbackFields": [
     "releaseDate"
    ]
@@ -5251,7 +5249,7 @@
      "supported": false
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -5365,7 +5363,7 @@
     "raid": "1/0（出荷時RAID1）",
     "warranty": "3年間"
    },
-   "lastCheckedAt": "2026-12-15T14:24:11.688Z",
+   "lastCheckedAt": "2026-12-16T08:52:29.021Z",
    "fallbackFields": []
   },
   {
@@ -5408,7 +5406,7 @@
      "supported": false
     },
     "Active Directory連携": {
-     "value": "〇",
+     "value": "○",
      "supported": true
     },
     "iSCSIターゲット": {
@@ -5522,7 +5520,7 @@
     "raid": "－",
     "warranty": "3年"
    },
-   "lastCheckedAt": "2026-12-15T14:24:21.148Z",
+   "lastCheckedAt": "2026-12-16T08:52:39.628Z",
    "fallbackFields": [
     "raidModes"
    ]
