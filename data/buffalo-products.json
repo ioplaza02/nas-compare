@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:03:33.853Z",
+ "updatedAt": "2026-12-22T23:33:44.354Z",
  "source": "バッファロー公式サイト（buffalo.jp）商品ページの仕様表",
  "newProducts": [
   {
@@ -194,7 +194,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:57:05.699Z",
+   "lastCheckedAt": "2026-12-22T23:27:16.760Z",
    "fallbackFields": []
   },
   {
@@ -377,7 +377,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:57:19.676Z",
+   "lastCheckedAt": "2026-12-22T23:27:30.173Z",
    "fallbackFields": []
   },
   {
@@ -560,7 +560,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:57:33.751Z",
+   "lastCheckedAt": "2026-12-22T23:27:44.160Z",
    "fallbackFields": []
   },
   {
@@ -720,7 +720,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:57:43.705Z",
+   "lastCheckedAt": "2026-12-22T23:27:54.167Z",
    "fallbackFields": []
   },
   {
@@ -859,7 +859,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびSSD) ※SSDが保証総書込み容量(TBW)に達した場合は、書き込み保証対象外となります"
    },
-   "lastCheckedAt": "2026-12-22T00:57:49.707Z",
+   "lastCheckedAt": "2026-12-22T23:28:00.165Z",
    "fallbackFields": []
   },
   {
@@ -1075,7 +1075,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:58:09.712Z",
+   "lastCheckedAt": "2026-12-22T23:28:20.128Z",
    "fallbackFields": []
   },
   {
@@ -1290,7 +1290,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:58:29.790Z",
+   "lastCheckedAt": "2026-12-22T23:28:40.856Z",
    "fallbackFields": []
   },
   {
@@ -1476,7 +1476,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:58:43.712Z",
+   "lastCheckedAt": "2026-12-22T23:28:54.752Z",
    "fallbackFields": []
   },
   {
@@ -1662,7 +1662,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:58:57.733Z",
+   "lastCheckedAt": "2026-12-22T23:29:08.266Z",
    "fallbackFields": []
   },
   {
@@ -1805,7 +1805,7 @@
      "priceIncTax": 1199000,
      "priceExTax": 1090000,
      "priceText": "1,199,000円(税抜1,090,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS51220RH4004",
@@ -1815,7 +1815,7 @@
      "priceIncTax": 1342000,
      "priceExTax": 1220000,
      "priceText": "1,342,000円(税抜1,220,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS51220RH4812",
@@ -1835,10 +1835,10 @@
      "priceIncTax": 1474000,
      "priceExTax": 1340000,
      "priceText": "1,474,000円(税抜1,340,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     },
     {
      "sku": "TS51220RH6404",
@@ -1861,10 +1861,10 @@
      "priceIncTax": 2134000,
      "priceExTax": 1940000,
      "priceText": "2,134,000円(税抜1,940,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     },
     {
      "sku": "TS51220RH9612",
@@ -1874,7 +1874,7 @@
      "priceIncTax": 2486000,
      "priceExTax": 2260000,
      "priceText": "2,486,000円(税抜2,260,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS51220RH12012",
@@ -1884,7 +1884,7 @@
      "priceIncTax": 3190000,
      "priceExTax": 2900000,
      "priceText": "3,190,000円(税抜2,900,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS51220RH14412",
@@ -1894,10 +1894,10 @@
      "priceIncTax": 3608000,
      "priceExTax": 3280000,
      "priceText": "3,608,000円(税抜3,280,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     },
     {
      "sku": "TS51220RH19212",
@@ -1920,10 +1920,10 @@
      "priceIncTax": 5588000,
      "priceExTax": 5080000,
      "priceText": "5,588,000円(税抜5,080,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     }
    ],
    "sourceUrl": "https://www.buffalo.jp/product/detail/ts51220rh3204.html",
@@ -1939,7 +1939,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T00:59:28.134Z",
+   "lastCheckedAt": "2026-12-22T23:29:38.740Z",
    "fallbackFields": []
   },
   {
@@ -2066,7 +2066,7 @@
      "priceIncTax": 1595000,
      "priceExTax": 1450000,
      "priceText": "1,595,000円(税抜1,450,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS71210RH4004",
@@ -2076,7 +2076,7 @@
      "priceIncTax": 1738000,
      "priceExTax": 1580000,
      "priceText": "1,738,000円(税抜1,580,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS71210RH4812",
@@ -2096,10 +2096,10 @@
      "priceIncTax": 1870000,
      "priceExTax": 1700000,
      "priceText": "1,870,000円(税抜1,700,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     },
     {
      "sku": "TS71210RH6404",
@@ -2122,10 +2122,10 @@
      "priceIncTax": 2530000,
      "priceExTax": 2300000,
      "priceText": "2,530,000円(税抜2,300,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     },
     {
      "sku": "TS71210RH9612",
@@ -2135,7 +2135,7 @@
      "priceIncTax": 2882000,
      "priceExTax": 2620000,
      "priceText": "2,882,000円(税抜2,620,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS71210RH12012",
@@ -2145,7 +2145,7 @@
      "priceIncTax": 3586000,
      "priceExTax": 3260000,
      "priceText": "3,586,000円(税抜3,260,000円)",
-     "priceStatus": "新価格"
+     "priceStatus": "在庫限り"
     },
     {
      "sku": "TS71210RH14412",
@@ -2155,10 +2155,10 @@
      "priceIncTax": 4004000,
      "priceExTax": 3640000,
      "priceText": "4,004,000円(税抜3,640,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     },
     {
      "sku": "TS71210RH19212",
@@ -2181,10 +2181,10 @@
      "priceIncTax": 5984000,
      "priceExTax": 5440000,
      "priceText": "5,984,000円(税抜5,440,000円)",
+     "priceStatus": "在庫限り",
      "infoNotes": [
       "受注生産"
-     ],
-     "priceStatus": "新価格"
+     ]
     }
    ],
    "sourceUrl": "https://www.buffalo.jp/product/detail/ts71210rh3204.html",
@@ -2200,7 +2200,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間（本体およびハードディスク）"
    },
-   "lastCheckedAt": "2026-12-22T00:59:53.768Z",
+   "lastCheckedAt": "2026-12-22T23:30:04.803Z",
    "fallbackFields": []
   },
   {
@@ -2350,7 +2350,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:00:02.163Z",
+   "lastCheckedAt": "2026-12-22T23:30:12.723Z",
    "fallbackFields": []
   },
   {
@@ -2522,7 +2522,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:00:13.746Z",
+   "lastCheckedAt": "2026-12-22T23:30:24.192Z",
    "fallbackFields": []
   },
   {
@@ -2714,7 +2714,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:00:29.745Z",
+   "lastCheckedAt": "2026-12-22T23:30:40.487Z",
    "fallbackFields": []
   },
   {
@@ -2887,7 +2887,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:00:42.107Z",
+   "lastCheckedAt": "2026-12-22T23:30:52.239Z",
    "fallbackFields": []
   },
   {
@@ -3039,7 +3039,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:00:51.826Z",
+   "lastCheckedAt": "2026-12-22T23:31:02.298Z",
    "fallbackFields": []
   },
   {
@@ -3191,7 +3191,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:01.772Z",
+   "lastCheckedAt": "2026-12-22T23:31:12.900Z",
    "fallbackFields": []
   },
   {
@@ -3344,7 +3344,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:12.171Z",
+   "lastCheckedAt": "2026-12-22T23:31:22.287Z",
    "fallbackFields": []
   },
   {
@@ -3497,7 +3497,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:22.158Z",
+   "lastCheckedAt": "2026-12-22T23:31:32.784Z",
    "fallbackFields": []
   },
   {
@@ -3650,7 +3650,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:31.843Z",
+   "lastCheckedAt": "2026-12-22T23:31:43.123Z",
    "fallbackFields": []
   },
   {
@@ -3793,7 +3793,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:39.821Z",
+   "lastCheckedAt": "2026-12-22T23:31:50.251Z",
    "fallbackFields": []
   },
   {
@@ -3947,7 +3947,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:49.798Z",
+   "lastCheckedAt": "2026-12-22T23:32:00.921Z",
    "fallbackFields": []
   },
   {
@@ -4101,7 +4101,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:01:59.790Z",
+   "lastCheckedAt": "2026-12-22T23:32:10.316Z",
    "fallbackFields": []
   },
   {
@@ -4255,7 +4255,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:02:09.797Z",
+   "lastCheckedAt": "2026-12-22T23:32:20.343Z",
    "fallbackFields": []
   },
   {
@@ -4409,7 +4409,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:02:19.804Z",
+   "lastCheckedAt": "2026-12-22T23:32:30.298Z",
    "fallbackFields": []
   },
   {
@@ -4563,7 +4563,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:02:29.808Z",
+   "lastCheckedAt": "2026-12-22T23:32:40.941Z",
    "fallbackFields": []
   },
   {
@@ -4729,7 +4729,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:02:42.202Z",
+   "lastCheckedAt": "2026-12-22T23:32:52.275Z",
    "fallbackFields": [
     "releaseDate"
    ]
@@ -4897,7 +4897,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:02:53.819Z",
+   "lastCheckedAt": "2026-12-22T23:33:04.303Z",
    "fallbackFields": []
   },
   {
@@ -5049,7 +5049,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:03:03.859Z",
+   "lastCheckedAt": "2026-12-22T23:33:14.262Z",
    "fallbackFields": []
   },
   {
@@ -5201,7 +5201,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-22T01:03:13.866Z",
+   "lastCheckedAt": "2026-12-22T23:33:24.289Z",
    "fallbackFields": [
     "releaseDate"
    ]
@@ -5363,7 +5363,7 @@
     "raid": "1/0（出荷時RAID1）",
     "warranty": "3年間"
    },
-   "lastCheckedAt": "2026-12-22T01:03:23.818Z",
+   "lastCheckedAt": "2026-12-22T23:33:34.268Z",
    "fallbackFields": []
   },
   {
@@ -5520,7 +5520,7 @@
     "raid": "－",
     "warranty": "3年"
    },
-   "lastCheckedAt": "2026-12-22T01:03:33.852Z",
+   "lastCheckedAt": "2026-12-22T23:33:44.353Z",
    "fallbackFields": [
     "raidModes"
    ]
