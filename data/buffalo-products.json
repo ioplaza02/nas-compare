@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T23:17:13.609Z",
+ "updatedAt": "2026-12-25T23:15:20.650Z",
  "source": "バッファロー公式サイト（buffalo.jp）商品ページの仕様表",
  "newProducts": [
   {
@@ -180,7 +180,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:10:45.508Z",
+   "lastCheckedAt": "2026-12-25T23:08:52.469Z",
    "fallbackFields": []
   },
   {
@@ -363,7 +363,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:10:59.112Z",
+   "lastCheckedAt": "2026-12-25T23:09:06.520Z",
    "fallbackFields": []
   },
   {
@@ -546,7 +546,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:11:13.049Z",
+   "lastCheckedAt": "2026-12-25T23:09:20.918Z",
    "fallbackFields": []
   },
   {
@@ -706,7 +706,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:11:23.648Z",
+   "lastCheckedAt": "2026-12-25T23:09:30.199Z",
    "fallbackFields": []
   },
   {
@@ -845,7 +845,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびSSD) ※SSDが保証総書込み容量(TBW)に達した場合は、書き込み保証対象外となります"
    },
-   "lastCheckedAt": "2026-12-24T23:11:29.631Z",
+   "lastCheckedAt": "2026-12-25T23:09:36.480Z",
    "fallbackFields": []
   },
   {
@@ -1061,7 +1061,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:11:49.544Z",
+   "lastCheckedAt": "2026-12-25T23:09:56.541Z",
    "fallbackFields": []
   },
   {
@@ -1276,7 +1276,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:12:09.042Z",
+   "lastCheckedAt": "2026-12-25T23:10:17.031Z",
    "fallbackFields": []
   },
   {
@@ -1462,7 +1462,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:12:23.073Z",
+   "lastCheckedAt": "2026-12-25T23:10:30.516Z",
    "fallbackFields": []
   },
   {
@@ -1648,7 +1648,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:12:37.632Z",
+   "lastCheckedAt": "2026-12-25T23:10:44.507Z",
    "fallbackFields": []
   },
   {
@@ -1925,7 +1925,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:13:07.737Z",
+   "lastCheckedAt": "2026-12-25T23:11:14.481Z",
    "fallbackFields": []
   },
   {
@@ -2186,7 +2186,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間（本体およびハードディスク）"
    },
-   "lastCheckedAt": "2026-12-24T23:13:33.191Z",
+   "lastCheckedAt": "2026-12-25T23:11:40.989Z",
    "fallbackFields": []
   },
   {
@@ -2336,7 +2336,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:13:41.019Z",
+   "lastCheckedAt": "2026-12-25T23:11:48.909Z",
    "fallbackFields": []
   },
   {
@@ -2508,7 +2508,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:13:53.724Z",
+   "lastCheckedAt": "2026-12-25T23:12:00.571Z",
    "fallbackFields": []
   },
   {
@@ -2700,7 +2700,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:14:09.103Z",
+   "lastCheckedAt": "2026-12-25T23:12:16.601Z",
    "fallbackFields": []
   },
   {
@@ -2873,7 +2873,7 @@
     "raid": "6/5/10/1/0（出荷時 RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:14:21.658Z",
+   "lastCheckedAt": "2026-12-25T23:12:28.560Z",
    "fallbackFields": []
   },
   {
@@ -3025,7 +3025,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:14:31.127Z",
+   "lastCheckedAt": "2026-12-25T23:12:39.015Z",
    "fallbackFields": []
   },
   {
@@ -3177,7 +3177,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:14:41.190Z",
+   "lastCheckedAt": "2026-12-25T23:12:48.719Z",
    "fallbackFields": []
   },
   {
@@ -3330,7 +3330,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:14:51.126Z",
+   "lastCheckedAt": "2026-12-25T23:12:58.627Z",
    "fallbackFields": []
   },
   {
@@ -3483,7 +3483,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:01.110Z",
+   "lastCheckedAt": "2026-12-25T23:13:08.547Z",
    "fallbackFields": []
   },
   {
@@ -3636,7 +3636,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:11.047Z",
+   "lastCheckedAt": "2026-12-25T23:13:18.552Z",
    "fallbackFields": []
   },
   {
@@ -3779,7 +3779,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:19.051Z",
+   "lastCheckedAt": "2026-12-25T23:13:26.685Z",
    "fallbackFields": []
   },
   {
@@ -3933,7 +3933,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:29.064Z",
+   "lastCheckedAt": "2026-12-25T23:13:36.650Z",
    "fallbackFields": []
   },
   {
@@ -4087,7 +4087,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:39.050Z",
+   "lastCheckedAt": "2026-12-25T23:13:46.569Z",
    "fallbackFields": []
   },
   {
@@ -4241,7 +4241,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:49.632Z",
+   "lastCheckedAt": "2026-12-25T23:13:56.605Z",
    "fallbackFields": []
   },
   {
@@ -4395,7 +4395,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:15:59.125Z",
+   "lastCheckedAt": "2026-12-25T23:14:06.582Z",
    "fallbackFields": []
   },
   {
@@ -4549,7 +4549,7 @@
     "raid": "6/5/10/0（出荷時RAID6）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:16:09.118Z",
+   "lastCheckedAt": "2026-12-25T23:14:16.640Z",
    "fallbackFields": []
   },
   {
@@ -4715,7 +4715,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:16:21.683Z",
+   "lastCheckedAt": "2026-12-25T23:14:28.646Z",
    "fallbackFields": [
     "releaseDate"
    ]
@@ -4883,7 +4883,7 @@
     "raid": "5/1/0（出荷時RAID5）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:16:33.129Z",
+   "lastCheckedAt": "2026-12-25T23:14:40.837Z",
    "fallbackFields": []
   },
   {
@@ -5035,7 +5035,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:16:43.736Z",
+   "lastCheckedAt": "2026-12-25T23:14:50.685Z",
    "fallbackFields": []
   },
   {
@@ -5187,7 +5187,7 @@
     "raid": "1/0（出荷時 RAID1）",
     "warranty": "3年間(本体およびハードディスク)"
    },
-   "lastCheckedAt": "2026-12-24T23:16:53.139Z",
+   "lastCheckedAt": "2026-12-25T23:15:01.081Z",
    "fallbackFields": [
     "releaseDate"
    ]
@@ -5349,7 +5349,7 @@
     "raid": "1/0（出荷時RAID1）",
     "warranty": "3年間"
    },
-   "lastCheckedAt": "2026-12-24T23:17:03.680Z",
+   "lastCheckedAt": "2026-12-25T23:15:10.616Z",
    "fallbackFields": []
   },
   {
@@ -5506,7 +5506,7 @@
     "raid": "－",
     "warranty": "3年"
    },
-   "lastCheckedAt": "2026-12-24T23:17:13.609Z",
+   "lastCheckedAt": "2026-12-25T23:15:20.650Z",
    "fallbackFields": [
     "raidModes"
    ]
